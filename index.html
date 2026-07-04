@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMAN1 BORONADU - Website Resmi Sekolah</title>
+<meta name="description" content="Website resmi SMAN1 BORONADU. Informasi profil sekolah, jurusan, berita, fasilitas, dan PPDB.">
+
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="style.css">
+
+<style>
+  .hero-slide {
+    display: table;
+    width: 100%;
+  }
+
+  .hero-slide .hero-caption {
+    display: table-cell;
+    vertical-align: middle;
+    float: none;
+  }
+
+  .hero-actions a,
+  .ppdb-actions a {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  .section-pad .row > [class*="col-"],
+  footer .row > [class*="col-"] {
+    margin-bottom: 20px;
+  }
+
+  .footer-brand {
+    display: table;
+    margin-bottom: 15px;
+  }
+
+  .footer-brand img,
+  .footer-brand span {
+    display: table-cell;
+    vertical-align: middle;
+  }
+
+  .footer-brand span {
+    padding-left: 8px;
+  }
+
+  .footer-list li {
+    margin-bottom: 8px;
+  }
+  .carousel{
+    margin-top:20px;
+    padding-bottom: 50px;
+}
+.carousel-inner .item {
+    position: relative;
+}
+
+.carousel-inner .item img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-inner .item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35); /* Atur tingkat gelap */
+    z-index: 1;
+}
+
+.carousel-caption {
+    z-index: 2;
+}
+.navbar-brand {
+        padding-top: 8px;
+        padding-bottom: 8px;
+        height: auto;
+    }
+
+    .navbar-brand img {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        display: inline-block;
+        vertical-align: middle;
+        margin-right: 8px;
+    }
+
+    .brand-text {
+        display: inline-block;
+        vertical-align: middle;
+        line-height: 1.1;
+        color: #fff;
+        font-size: 15px;
+        font-weight: bold;
+    }
+/* .carousel-caption {
+  color: grey;
+} */
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-inverse">
+
+    <div class="container">
+
+        <div class="navbar-header">
+
+            <button type="button"
+                    class="navbar-toggle collapsed"
+                    data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-1"
+                    aria-expanded="false">
+
+                <span class="sr-only">Toggle Navigation</span>
+
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+
+            </button>
+
+            <a class="navbar-brand" href="#beranda">
+                <img src="assets/logo.jpeg" alt="Logo Sekolah">
+                <span class="brand-text">
+                    <span>SMA NEGERI </span>
+                    <span>1</span>
+                    <span>BORONADU</span>
+                </span>
+            </a>
+
+        </div>
+
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+
+            <ul class="nav navbar-nav">
+
+                <li class="active">
+                    <a href="index.html">
+                        Beranda
+                        <span class="sr-only">(current)</span>
+                    </a>
+                </li>
+
+                <li><a href="profil.html">Profil sekolah</a></li>
+                <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">
+            Jurusan <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu" role="menu">
+            <li><a href="jurusan-ipa.html"><i class="bi bi-hdd-network"></i> Ilmu Pengetahuan Alam</a></li>
+            <li><a href="jurusan-ips.html"><i class="bi bi-code-slash"></i> Ilmu Pengetahuan Sosial</a></li>
+          </ul>
+        </li>
+             <li class="active"><a href="index.html#berita">Berita</a></li>
+        <li><a href="index.html#fasilitas">Fasilitas</a></li>
+        <li><a href="index.html#ppdb">PPDB</a></li>
+        <li><a href="index.html#kontak">Kontak</a></li>
+        <li><a class="btn-ppdb-nav" href="index.html#ppdb">Daftar PPDB</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<header id="beranda">
+  <div class="container">
+
+<div class="row">
+
+<div class="col-md-12">
+
+<div id="contoh-carousel" class="carousel slide" data-ride="carousel">
+
+<ol class="carousel-indicators">
+
+<li data-target="#contoh-carousel" data-slide-to="0" class="active"></li>
+
+<li data-target="#contoh-carousel" data-slide-to="1"></li>
+
+<li data-target="#contoh-carousel" data-slide-to="2"></li>
+
+</ol>
+
+<div class="carousel-inner" role="listbox">
+
+<div class="item active">
+
+<img src="assets/agustus.jpeg" alt="Keterangan Gambar Satu">
+
+<div class="carousel-caption">
+
+<h1>Selamat Datang di Website Resmi Sekolah</h1>
+
+<h2>Dalam Website</h2>
+
+<p>
+SMAN1 BORONADU mencetak generasi kompeten, adaptif, dan berkarakter melalui pendidikan kejuruan yang relevan dengan dunia kerja.
+</p>
+
+<p>
+
+<a href="profil.html" class="btn-hero-primary">Profil Sekolah</a>
+<a href="#ppdb" class="btn-hero-outline">PPDB 2026/2027</a>
+
+</p>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<img src="assets/halaman.jpeg" alt="Keterangan Gambar Dua">
+
+<div class="carousel-caption">
+
+<h1>Laboratorium Modern untuk Praktik Nyata</h1>
+            <p>Ruang laboratorium komputer dan jaringan yang dilengkapi peralatan mutakhir untuk menunjang kompetensi siswa di setiap jurusan.</p>
+
+<p>
+
+<a href="#fasilitas" class="btn-hero-primary">Lihat Fasilitas</a>
+<a href="#jurusan" class="btn-hero-outline">Jelajahi Jurusan</a>
+
+</p>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<img src="assets/ukk.jpeg" alt="Keterangan Gambar Tiga">
+
+<div class="carousel-caption">
+
+<h1>Berprestasi di Tingkat Regional &amp; Nasional</h1>
+ <p>Siswa-siswi kami secara konsisten mengukir prestasi dalam kompetisi akademik maupun non-akademik setiap tahunnya.</p>
+
+<p>
+
+<a href="#statistik" class="btn-hero-primary">Lihat Statistik</a>
+              <a href="#galeri" class="btn-hero-outline">Galeri Sekolah</a>
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<a class="left carousel-control"
+href="#contoh-carousel"
+role="button"
+data-slide="prev">
+
+<span class="glyphicon glyphicon-chevron-left"
+aria-hidden="true"></span>
+
+<span class="sr-only">Prev</span>
+
+</a>
+
+<a class="right carousel-control"
+href="#contoh-carousel"
+role="button"
+data-slide="next">
+
+<span class="glyphicon glyphicon-chevron-right"
+aria-hidden="true"></span>
+
+<span class="sr-only">Next</span>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+</header>
+
+<div class="container stat-strip-wrap" id="statistik">
+  <div class="stat-strip row">
+    <div class="col-xs-6 col-md-3 stat-item">
+      <div class="stat-num">30</div>
+      <div class="stat-label">GURU &amp; TENAGA PENDIDIK</div>
+    </div>
+    <div class="col-xs-6 col-md-3 stat-item">
+      <div class="stat-num">300</div>
+      <div class="stat-label">SISWA AKTIF</div>
+    </div>
+    <div class="col-xs-6 col-md-3 stat-item">
+      <div class="stat-num">2</div>
+      <div class="stat-label">KOMPETENSI KEAHLIAN</div>
+    </div>
+    <div class="col-xs-6 col-md-3 stat-item">
+      <div class="stat-num">85+</div>
+      <div class="stat-label">PRESTASI DIRAIH</div>
+    </div>
+  </div>
+</div>
+
+<section class="section-pad" id="profil">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <div class="img-frame">
+          <img src="assets/halaman.jpeg" class="profil-img-utama img-responsive" alt="Gedung SMAN1 BORONADU">
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <span class="eyebrow"><i class="bi bi-building"></i> Profil Sekolah</span>
+        <h2 class="section-title">Mengenal Lebih Dekat SMAN1 BORONADU</h2>
+        <p class="text-muted">Berdiri sejak tahun 1998, SMAN1 BORONADU tumbuh menjadi salah satu sekolah kejuruan rujukan di daerahnya. Kami berkomitmen mencetak lulusan yang siap kerja, siap usaha, dan siap melanjutkan pendidikan ke jenjang yang lebih tinggi.</p>
+
+        <div class="row">
+          <div class="col-md-6">
+            <h6><strong><i class="bi bi-eye text-primary"></i> Visi</strong></h6>
+            <p class="text-muted">Menjadi lembaga pendidikan kejuruan unggul yang menghasilkan lulusan kompeten, mandiri, dan berakhlak mulia.</p>
+          </div>
+
+          <div class="col-md-6">
+            <h6><strong><i class="bi bi-flag text-primary"></i> Misi</strong></h6>
+            <p class="text-muted">Menyelenggarakan pembelajaran berbasis industri, membangun karakter siswa, dan menjalin kemitraan luas dengan dunia usaha.</p>
+          </div>
+        </div>
+
+        <a href="profil.html" class="btn-baca">Selengkapnya tentang sekolah kami <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-10 col-md-offset-1">
+        <div class="card-sambutan">
+          <div class="row">
+            <div class="col-md-2 text-center">
+              <img src="assets/kepalasekolah.jpeg" class="foto-kepsek img-responsive center-block" alt="Kepala Sekolah SMAN1 BORONADU">
+            </div>
+
+            <div class="col-md-10">
+              <p class="text-muted">
+                "Pendidikan di SMA bukan hanya berfokus pada pencapaian akademik, tetapi juga pada pembentukan karakter, integritas, dan kepemimpinan. Kami berkomitmen menciptakan lingkungan belajar yang inspiratif agar setiap peserta didik mampu mengembangkan potensi, meraih prestasi, serta siap menghadapi tantangan di jenjang pendidikan yang lebih tinggi dan kehidupan bermasyarakat."
+              </p>
+              <h6><strong>Sriana Biduwanti Dakhi, S.Pd.</strong></h6>
+              <span class="text-muted">Kepala SMAN1 BORONADU</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="menu-cepat">
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-6 col-md-3">
+        <a href="#" class="card-menu-cepat">
+          <div class="icon-circle"><i class="bi bi-laptop"></i></div>
+          <h6><strong>E-Learning</strong></h6>
+          <span class="text-muted">Portal belajar daring siswa</span>
+        </a>
+      </div>
+
+      <div class="col-xs-6 col-md-3">
+        <a href="#pengumuman" class="card-menu-cepat">
+          <div class="icon-circle"><i class="bi bi-megaphone"></i></div>
+          <h6><strong>Pengumuman</strong></h6>
+          <span class="text-muted">Info terbaru sekolah</span>
+        </a>
+      </div>
+
+      <div class="col-xs-6 col-md-3">
+        <a href="#" class="card-menu-cepat">
+          <div class="icon-circle"><i class="bi bi-journal-check"></i></div>
+          <h6><strong>Nilai</strong></h6>
+          <span class="text-muted">Cek hasil belajar</span>
+        </a>
+      </div>
+
+      <div class="col-xs-6 col-md-3">
+        <a href="#ppdb" class="card-menu-cepat">
+          <div class="icon-circle"><i class="bi bi-pencil-square"></i></div>
+          <h6><strong>PPDB</strong></h6>
+          <span class="text-muted">Pendaftaran siswa baru</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad bg-white" id="jurusan">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow"><i class="bi bi-diagram-3"></i> Kompetensi Keahlian</span>
+      <h2 class="section-title">Dua Jurusan Unggulan</h2>
+      <p class="text-muted center-block" style="max-width:560px;">Pilih jurusan yang sesuai dengan minat dan cita-cita kariermu.</p>
+    </div>
+
+    <div class="row">
+      <div class="col-md-4 col-md-offset-2">
+        <div class="card-sekolah">
+          <img src="assets/praktek.jpeg" class="card-img-crop img-responsive" alt="Jurusan Ilmu Pengetahuan Alam">
+          <div>
+            <h6><strong>Ilmu Pengetahuan Alam (IPA)</strong></h6>
+            <p class="text-muted">Mempelajari konsep dasar biologi, fisika, dan kimia untuk memahami fenomena alam serta mengembangkan kemampuan berpikir ilmiah, analitis, dan pemecahan masalah.</p>
+            <a href="jurusan-ipa.html" class="btn btn-primary">
+    Lihat Detail <span class="glyphicon glyphicon-arrow-right"></span>
+</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card-sekolah">
+          <img src="assets/guru dan siswa.jpeg" class="card-img-crop img-responsive" alt="Jurusan Ilmu Pengetahuan Sosial">
+          <div>
+            <h6><strong>Ilmu Pengetahuan Sosial (IPS)</strong></h6>
+            <p class="text-muted">Mempelajari berbagai aspek kehidupan sosial melalui geografi, sejarah, ekonomi, dan sosiologi guna membentuk peserta didik yang kritis, peduli, dan bertanggung jawab.</p>
+           <a href="jurusan-ips.html" class="btn btn-primary">
+    Lihat Detail <span class="glyphicon glyphicon-arrow-right"></span>
+</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="berita">
+    <div class="container">
+
+        <div class="text-center">
+            <span class="eyebrow">
+                <span class="glyphicon glyphicon-list-alt"></span>
+                Agenda sekolah
+            </span>
+
+            <h2 class="section-title">Berita &amp; Kegiatan Sekolah</h2>
+        </div>
+
+        <div class="row">
+
+            <!-- Berita 1 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/agustus.jpeg" class="img-responsive card-img-crop" alt="HUT RI">
+
+                    <div class="caption">
+                        <span class="badge-tanggal">17 Agustus 2025</span>
+
+                        <h4><strong>Peringatan HUT ke-80 Kemerdekaan Republik Indonesia</strong></h4>
+
+                        <p class="text-muted">
+                            SMA Negeri 1 Boronadu menyelenggarakan upacara bendera dan berbagai kegiatan
+                            untuk memperingati HUT ke-80 Republik Indonesia sebagai wujud penghormatan
+                            terhadap jasa para pahlawan.
+                        </p>
+
+                        <a href="berita-1.html" class="btn btn-primary">
+                            Baca Selengkapnya
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 2 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/seminar1.jpeg" class="img-responsive card-img-crop" alt="Seminar">
+
+                    <div class="caption">
+                        <span class="badge-tanggal">23 September 2025</span>
+
+                        <h4><strong>Seminar Motivasi Belajar dan Persiapan Masa Depan</strong></h4>
+
+                        <p class="text-muted">
+                            SMA Negeri 1 Boronadu menyelenggarakan seminar motivasi untuk meningkatkan
+                            semangat belajar dan mempersiapkan siswa menghadapi jenjang pendidikan yang
+                            lebih tinggi.
+                        </p>
+
+                        <a href="berita-2.html" class="btn btn-primary">
+                            Baca Selengkapnya
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 3 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/hariguru.jpeg" class="img-responsive card-img-crop" alt="Hari Guru">
+
+                    <div class="caption">
+                        <span class="badge-tanggal">25 November 2025</span>
+
+                        <h4><strong>Peringatan Hari Guru Nasional</strong></h4>
+
+                        <p class="text-muted">
+                            Seluruh warga SMA Negeri 1 Boronadu memperingati Hari Guru Nasional melalui
+                            upacara dan berbagai kegiatan sebagai bentuk penghormatan kepada guru.
+                        </p>
+
+                        <a href="berita-3.html" class="btn btn-primary">
+                            Baca Selengkapnya
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 4 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/ligos.jpeg" class="img-responsive card-img-crop" alt="Liga OSIS">
+
+                    <div class="caption">
+                        <span class="badge-tanggal">30 April 2026</span>
+
+                        <h4><strong>Liga OSIS SMA Negeri 1 Boronadu Berlangsung Meriah</strong></h4>
+
+                        <p class="text-muted">
+                            Liga OSIS antar kelas diselenggarakan sebagai ajang mempererat kebersamaan,
+                            menjunjung sportivitas, dan mengembangkan bakat siswa.
+                        </p>
+
+                        <a href="berita-4.html" class="btn btn-primary">
+                            Baca Selengkapnya
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section class="section-pad" id="fasilitas">
+    <div class="container">
+
+        <div class="text-center">
+            <span class="eyebrow">
+                <span class="glyphicon glyphicon-list-alt"></span>
+                Fasilitas
+            </span>
+
+            <h2 class="section-title">Fasilitas Sekolah</h2>
+        </div>
+
+        <div class="row">
+
+            <!-- Berita 1 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/ligos.jpeg" class="img-responsive card-img-crop" alt="HUT RI">
+
+                    <div class="caption">
+                      <h6><strong>Lapangan Olahraga</strong></h6>
+            <p class="text-muted">Fasilitas olahraga lengkap untuk basket, futsal, dan voli.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 2 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/lab.jpeg" class="img-responsive card-img-crop" alt="Seminar">
+
+                    <div class="caption">
+                      <h6><strong>Laboratorium Komputer</strong></h6>
+            <p class="text-muted">Dilengkapi 40 unit komputer dan koneksi internet berkecepatan tinggi.</p>
+          </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 3 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/mengajar.jpeg" class="img-responsive card-img-crop" alt="Hari Guru">
+
+                    <div class="caption">
+                      <h6><strong>Ruangan Kelas yang Nyaman</strong></h6>
+            <p class="text-muted">Ruang kelas yang bersih, nyaman, dan dilengkapi fasilitas pembelajaran untuk menciptakan suasana belajar yang kondusif.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 4 -->
+            <div class="col-xs-12 col-sm-6 col-md-6">
+                <div class="card-sekolah">
+                    <img src="assets/perpustakaan.jpeg" class="img-responsive card-img-crop" alt="Liga OSIS">
+
+                    <div class="caption">
+                       <h6><strong>Perpustakaan</strong></h6>
+            <p class="text-muted">Koleksi ribuan buku dan ruang baca yang nyaman bagi siswa.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="section-pad" id="galeri">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow"><i class="bi bi-images"></i> Dokumentasi</span>
+      <h2 class="section-title">Galeri Sekolah</h2>
+    </div>
+    <div class="row">
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/foto bersama.jpeg" alt="Kegiatan belajar mengajar"><div class="galeri-overlay"><span>Kegiatan Belajar</span></div></div></div>
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/guru dan siswa.jpeg" alt="Upacara bendera"><div class="galeri-overlay"><span>Upacara Bendera</span></div></div></div>
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/ujian.jpeg" alt="Ekstrakurikuler siswa"><div class="galeri-overlay"><span>Ekstrakurikuler</span></div></div></div>
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/praktek.jpeg" alt="Praktik laboratorium"><div class="galeri-overlay"><span>Praktik Lab</span></div></div></div>
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/ruangan.jpeg" alt="Wisuda kelulusan"><div class="galeri-overlay"><span>Wisuda Kelulusan</span></div></div></div>
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/siswa1.jpeg" alt="Perlombaan siswa"><div class="galeri-overlay"><span>Perlombaan Siswa</span></div></div></div>
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/ligos.jpeg" alt="Kegiatan sosial"><div class="galeri-overlay"><span>Kegiatan Sosial</span></div></div></div>
+      <div class="col-xs-6 col-md-3"><div class="galeri-item"><img src="assets/lapangan.jpeg" alt="Kunjungan industri"><div class="galeri-overlay"><span>Kunjungan Industri</span></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="section-pad bg-white" id="agenda">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow"><i class="bi bi-calendar-event"></i> Kalender Kegiatan</span>
+      <h2 class="section-title">Agenda Sekolah</h2>
+    </div>
+    <div class="table-responsive">
+      <table class="table table-agenda">
+        <thead>
+          <tr>
+            <th>Tanggal</th>
+            <th>Agenda</th>
+            <th>Lokasi</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10 Juli 2026</td>
+            <td>Masa Pengenalan Lingkungan Sekolah (MPLS)</td>
+            <td>Aula Sekolah</td>
+            <td><span class="label label-primary">Akan Datang</span></td>
+          </tr>
+          <tr>
+            <td>22 Juli 2026</td>
+            <td>Rapat Orang Tua Siswa Baru</td>
+            <td>Ruang Serbaguna</td>
+            <td><span class="label label-primary">Akan Datang</span></td>
+          </tr>
+          <tr>
+            <td>17 Agustus 2026</td>
+            <td>Upacara Hari Kemerdekaan RI</td>
+            <td>Lapangan Sekolah</td>
+            <td><span class="label label-default">Terjadwal</span></td>
+          </tr>
+          <tr>
+            <td>5 September 2026</td>
+            <td>Lomba Kompetensi Siswa Tingkat Sekolah</td>
+            <td>Lab &amp; Ruang Kelas</td>
+            <td><span class="label label-default">Terjadwal</span></td>
+          </tr>
+          <tr>
+            <td>20 Juni 2026</td>
+            <td>Penerimaan Rapor Semester Genap</td>
+            <td>Ruang Kelas</td>
+            <td><span class="label label-success">Selesai</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<section class="section-pad" id="pengumuman">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow"><i class="bi bi-bell"></i> Informasi Resmi</span>
+      <h2 class="section-title">Pengumuman</h2>
+    </div>
+    <div class="row">
+      <div class="col-md-8 col-md-offset-2">
+        <div class="card-pengumuman">
+          <h6><strong><i class="bi bi-pin-angle text-primary"></i> Pendaftaran PPDB Gelombang 2 Resmi Dibuka</strong></h6>
+          <p class="text-muted">Pendaftaran peserta didik baru gelombang kedua dibuka mulai 1 Juli 2026 secara daring maupun langsung ke sekolah.</p>
+        </div>
+        <div class="card-pengumuman">
+          <h6><strong><i class="bi bi-pin-angle text-primary"></i> Libur Semester Genap</strong></h6>
+          <p class="text-muted">Libur semester genap berlangsung mulai 22 Juni hingga 9 Juli 2026. Kegiatan belajar aktif kembali pada MPLS.</p>
+        </div>
+        <div class="card-pengumuman">
+          <h6><strong><i class="bi bi-pin-angle text-primary"></i> Pengambilan Ijazah Kelulusan</strong></h6>
+          <p class="text-muted">Ijazah dapat diambil oleh siswa kelas XII di ruang Tata Usaha mulai tanggal 15 Juli 2026.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section-pad bg-white" id="ppdb">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8 col-md-offset-2">
+        <div class="ppdb-section text-center">
+          <span class="eyebrow"><i class="bi bi-pencil-square"></i> PPDB Tahun Ajaran 2026/2027</span>
+          <h2 class="section-title">Wujudkan Masa Depanmu di SMAN1 BORONADU</h2>
+          <p style="opacity:.9;">Bergabunglah bersama ribuan alumni sukses. Pendaftaran dibuka untuk seluruh jurusan dengan kuota terbatas.</p>
+
+          <div class="ppdb-actions">
+            <a href="ppdb-daftar.html" class="btn-ppdb-daftar">Daftar Sekarang</a>
+            <a href="ppdb-syarat.html" class="btn-ppdb-syarat">Lihat Persyaratan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="kontak">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow"><i class="bi bi-geo-alt"></i> Hubungi Kami</span>
+      <h2 class="section-title">Kontak Sekolah</h2>
+    </div>
+
+    <div class="row">
+      <div class="col-md-7">
+        <div class="kontak-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.3717157910714!2d97.7511966!3d0.8572879!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x302621b4b1da4c01%3A0x713431f9e06aa7e8!2sSMA%20NEGERI%201%20BORONADU!5e0!3m2!1sid!2sid!4v1782886754583!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+
+      <div class="col-md-5">
+        <div class="kontak-item">
+          <div class="kontak-icon"><i class="bi bi-geo-alt-fill"></i></div>
+          <div>
+            <h6><strong>Alamat</strong></h6>
+            <p class="text-muted">DESA BALOHILI GOMO, Kec. Boronadu, Kab. Nias Selatan, Sumatera Utara</p>
+          </div>
+        </div>
+
+        <div class="kontak-item">
+          <div class="kontak-icon"><i class="bi bi-telephone-fill"></i></div>
+          <div>
+            <h6><strong>Telepon</strong></h6>
+            <p class="text-muted">081263499437</p>
+          </div>
+        </div>
+
+        <div class="kontak-item">
+          <div class="kontak-icon"><i class="bi bi-envelope-fill"></i></div>
+          <div>
+            <h6><strong>Email</strong></h6>
+            <p class="text-muted">smanegeri1brdniselsumut@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="kontak-item">
+          <div class="kontak-icon"><i class="bi bi-clock-fill"></i></div>
+          <div>
+            <h6><strong>Jam Operasional</strong></h6>
+            <p class="text-muted">Senin - Jumat, 07.00 - 15.30 WIB</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-sekolah">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="footer-brand">
+          <img src="assets/logo.jpeg" alt="Logo Sekolah" style="width:42px;height:42px;border-radius:50%;">
+          <span><strong>SMAN1 BORONADU</strong></span>
+        </div>
+
+        <p>DESA BALOHILI GOMO, Kec. Boronadu, Kab. Nias Selatan, Sumatera Utara, Indonesia. Mencetak generasi kompeten, adaptif, dan berkarakter.</p>
+
+        <div class="footer-sosial">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-xs-6">
+        <h6>Tautan Cepat</h6>
+        <ul class="list-unstyled footer-list">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil Sekolah</a></li>
+          <li><a href="#berita">Berita</a></li>
+          <li><a href="#fasilitas">Fasilitas</a></li>
+          <li><a href="#ppdb">PPDB</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3 col-xs-6">
+        <h6>Jurusan</h6>
+        <ul class="list-unstyled footer-list">
+          <li><a href="jurusan-ipa.html">Ilmu Pengetahuan Alam (IPA)</a></li>
+          <li><a href="jurusan-ips.html">Ilmu Pengetahuan Sosial (IPS)</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-3">
+        <h6>Kontak</h6>
+        <ul class="list-unstyled footer-list">
+          <li><i class="bi bi-telephone"></i> 081263499437</li>
+          <li><i class="bi bi-envelope"></i> smanegeri1brdniselsumut@gmail.com</li>
+          <li><i class="bi bi-clock"></i> Senin-Jumat, 07.00-15.30 WIB</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bawah text-center">
+    <div class="container">
+      <span>&copy; 2026 SMAN1 BORONADU. Seluruh hak cipta dilindungi.</span>
+    </div>
+  </div>
+</footer>
+<a href="#beranda" class="btt"><i class="bi bi-arrow-up"></i></a>
+<script src="bootstrap/js/jquery.js"></script>
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+</body>
+</html>
